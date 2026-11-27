@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Netlify local state
+.netlify/
+
+# Environment files
+.env
+.env.*
+
+# Logs & OS clutter
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

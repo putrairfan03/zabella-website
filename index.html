@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zabella — The New Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-theme="mascara">
+  <section class="hero" id="hero" data-theme="mascara" aria-label="Zabella — The New Collection" aria-roledescription="carousel">
+    <header class="nav">
+      <a class="nav__logo" href="#hero" aria-label="Zabella Home">Zabella</a>
+
+      <nav class="nav__center" aria-label="Primary Navigation">
+        <ul class="nav__links">
+          <li><a class="nav__link" href="#shop">Shop</a></li>
+          <li><a class="nav__link" href="#collection">Collection</a></li>
+          <li><a class="nav__link" href="#story">The Story</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="nav__btn" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.2" />
+            <path d="M20 20l-4.2-4.2" />
+          </svg>
+        </button>
+
+        <button class="nav__btn nav__btn--heart" type="button" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 20.4s-7.5-4.8-9.3-9.1C1.3 7.9 3.4 4.5 6.9 4.5c2 0 3.7 1.1 5.1 2.8 1.4-1.7 3.1-2.8 5.1-2.8 3.5 0 5.6 3.4 4.2 6.8-1.8 4.3-9.3 9.1-9.3 9.1z" />
+          </svg>
+        </button>
+
+        <button
+          class="nav__btn nav__btn--menu"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9h16" />
+            <path d="M4 15h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" hidden>
+      <a class="mobile-menu__link" href="#shop">Shop</a>
+      <a class="mobile-menu__link" href="#collection">Collection</a>
+      <a class="mobile-menu__link" href="#story">The Story</a>
+      <a class="mobile-menu__link" href="#contact">Contact</a>
+    </nav>
+
+    <div class="stage" id="stage">
+      <!-- Normalized objectBoundingBox clipPaths for stationary product locks -->
+      <svg class="clip-defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="mascara-lock-clip" clipPathUnits="objectBoundingBox"></clipPath>
+          <clipPath id="lens-lock-clip" clipPathUnits="objectBoundingBox"></clipPath>
+          <clipPath id="sambal-lock-clip" clipPathUnits="objectBoundingBox"></clipPath>
+        </defs>
+      </svg>
+
+      <!-- ================================================================
+           SLIDE 1 (01): Zabella Mascara + Blooming Pink Peony Petals
+           ================================================================ -->
+      <div class="slide is-active" data-slide="0" role="group" aria-roledescription="slide" aria-label="1 of 3: Zabella Mascara">
+        <div class="video-wrap" data-media-wrap="0">
+          <img
+            class="hero-media hero-media--base"
+            src="zabella-mascara-hero-1280x720.jpg"
+            alt=""
+            width="1280"
+            height="720"
+            decoding="async"
+            fetchpriority="high"
+            aria-hidden="true"
+          />
+
+          <div class="bloom-layer bloom-layer--left" aria-hidden="true">
+            <img class="hero-media" src="zabella-mascara-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+          <div class="bloom-layer bloom-layer--right" aria-hidden="true">
+            <img class="hero-media" src="zabella-mascara-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+
+          <div class="hero-media-lock hero-media-lock--mascara" aria-hidden="true">
+            <img class="hero-media" src="zabella-mascara-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+
+          <div class="bloom-layer bloom-layer--front" aria-hidden="true">
+            <img class="hero-media" src="zabella-mascara-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+
+          <div class="bloom-shimmer" aria-hidden="true"></div>
+          <div class="bloom-caustic" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- ================================================================
+           SLIDE 2 (02): Zabella Lens + Drifting Pastel Clouds & Sparkles
+           ================================================================ -->
+      <div class="slide" data-slide="1" role="group" aria-roledescription="slide" aria-label="2 of 3: Zabella Lens" aria-hidden="true">
+        <div class="video-wrap video-wrap--lens" data-media-wrap="1">
+          <img
+            class="hero-media hero-media--base"
+            src="zabella-lens-hero-1280x720.jpg"
+            alt=""
+            width="1280"
+            height="720"
+            decoding="async"
+            aria-hidden="true"
+          />
+
+          <div class="cloud-layer cloud-layer--left" aria-hidden="true">
+            <img class="hero-media" src="zabella-lens-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+          <div class="cloud-layer cloud-layer--right" aria-hidden="true">
+            <img class="hero-media" src="zabella-lens-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+
+          <div class="hero-media-lock hero-media-lock--lens" aria-hidden="true">
+            <img class="hero-media" src="zabella-lens-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+
+          <div class="cloud-layer cloud-layer--front" aria-hidden="true">
+            <img class="hero-media" src="zabella-lens-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+
+          <div class="lens-glow" aria-hidden="true"></div>
+          <div class="lens-sparkles" aria-hidden="true">
+            <span class="sparkle sparkle--1"></span>
+            <span class="sparkle sparkle--2"></span>
+            <span class="sparkle sparkle--3"></span>
+            <span class="sparkle sparkle--4"></span>
+            <span class="sparkle sparkle--5"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================================================================
+           SLIDE 3 (03): Teratak Zabella Sambal Bilis + Steam & Ember Glow
+           ================================================================ -->
+      <div class="slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="3 of 3: Teratak Zabella Sambal Bilis" aria-hidden="true">
+        <div class="video-wrap video-wrap--sambal" data-media-wrap="2">
+          <img
+            class="hero-media hero-media--base"
+            src="sambal-kering-bilis-hero-1280x720.jpg"
+            alt=""
+            width="1280"
+            height="720"
+            decoding="async"
+            aria-hidden="true"
+          />
+
+          <div class="hero-media-lock hero-media-lock--sambal" aria-hidden="true">
+            <img class="hero-media" src="sambal-kering-bilis-hero-1280x720.jpg" alt="" width="1280" height="720" decoding="async" />
+          </div>
+
+          <div class="sambal-steam" aria-hidden="true">
+            <span class="steam-wisp steam-wisp--1"></span>
+            <span class="steam-wisp steam-wisp--2"></span>
+            <span class="steam-wisp steam-wisp--3"></span>
+          </div>
+
+          <div class="sambal-gold-shimmer" aria-hidden="true"></div>
+          <div class="sambal-ember" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Wordmark layers (dynamically clipped to active slide silhouette) -->
+      <div class="word-layer word-layer--glass" id="word-glass" aria-hidden="true">
+        <span class="wordmark">Zabella</span>
+      </div>
+
+      <div class="word-layer word-layer--main" id="word-main">
+        <h1 class="wordmark">Zabella</h1>
+      </div>
+
+      <div class="eyebrow">
+        <span class="eyebrow__text">THE NEW COLLECTION</span>
+        <span class="eyebrow__line" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!-- Left editorial copy block (smoothly updates per slide) -->
+    <div class="copy" id="copy-block">
+      <h2 class="copy__title" id="copy-title">A Refined Formula<br />for Effortless Volume</h2>
+      <p class="copy__desc" id="copy-desc">
+        Infused with Vitamin E and Argan Oil for weightless length, dramatic curl, and all-day smudge-free elegance.
+      </p>
+      <a class="copy__cta" id="copy-cta" href="#collection">
+        <span>Explore Collection</span>
+        <svg class="copy__cta-arrow" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- Right frosted glass pill card (smoothly updates per slide) -->
+    <a class="notes-card" id="notes-card" href="#product-mascara" aria-label="Key Ingredients: Vitamin E, Argan Oil, Natural Fiber">
+      <span class="notes-card__thumb" aria-hidden="true">
+        <img
+          class="notes-card__media notes-card__media--mascara is-active"
+          data-thumb="0"
+          src="zabella-mascara-hero-1280x720.jpg"
+          alt=""
+          width="1280"
+          height="720"
+          decoding="async"
+        />
+        <img
+          class="notes-card__media notes-card__media--lens"
+          data-thumb="1"
+          src="zabella-lens-hero-1280x720.jpg"
+          alt=""
+          width="1280"
+          height="720"
+          decoding="async"
+        />
+        <img
+          class="notes-card__media notes-card__media--sambal"
+          data-thumb="2"
+          src="sambal-kering-bilis-hero-1280x720.jpg"
+          alt=""
+          width="1280"
+          height="720"
+          decoding="async"
+        />
+      </span>
+      <span class="notes-card__body">
+        <span class="notes-card__title" id="notes-title">Key Ingredients</span>
+        <span class="notes-card__subtitle" id="notes-subtitle">Vitamin E, Argan Oil, Natural Fiber</span>
+      </span>
+      <svg class="notes-card__chevron" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 6l6 6-6 6" />
+      </svg>
+    </a>
+
+    <!-- Minimalist boutique slide controls -->
+    <div class="slider-controls" role="region" aria-label="Hero showcase controls">
+      <button class="slider-arrow" id="slide-prev" type="button" aria-label="Previous slide">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15 6l-6 6 6 6" />
+        </svg>
+      </button>
+
+      <div class="slider-dots" role="tablist" aria-label="Select product showcase">
+        <button class="slider-dot is-active" type="button" role="tab" aria-selected="true" data-go-slide="0" aria-label="Slide 01: Zabella Mascara">
+          <span class="slider-dot__num">01</span>
+          <span class="slider-dot__bar" aria-hidden="true"><span class="slider-dot__fill"></span></span>
+        </button>
+        <button class="slider-dot" type="button" role="tab" aria-selected="false" data-go-slide="1" aria-label="Slide 02: Zabella Lens">
+          <span class="slider-dot__num">02</span>
+          <span class="slider-dot__bar" aria-hidden="true"><span class="slider-dot__fill"></span></span>
+        </button>
+        <button class="slider-dot" type="button" role="tab" aria-selected="false" data-go-slide="2" aria-label="Slide 03: Teratak Zabella Sambal Bilis">
+          <span class="slider-dot__num">03</span>
+          <span class="slider-dot__bar" aria-hidden="true"><span class="slider-dot__fill"></span></span>
+        </button>
+      </div>
+
+      <button class="slider-arrow" id="slide-next" type="button" aria-label="Next slide">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 6l6 6-6 6" />
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 1: The Signature Collection (#collection / #shop)
+       ====================================================================== -->
+  <section class="section section--collection" id="collection" aria-labelledby="collection-heading">
+    <span id="shop" class="section-anchor" aria-hidden="true"></span>
+    <div class="section__inner">
+      <header class="section-head reveal">
+        <div class="section-eyebrow">
+          <span class="section-eyebrow__text">CURATED ESSENTIALS</span>
+          <span class="section-eyebrow__line" aria-hidden="true"></span>
+        </div>
+        <h2 class="section-title" id="collection-heading">Crafted to Elevate Every Detail</h2>
+        <p class="section-subtitle">
+          From effortless beauty to artisanal indulgence&mdash;discover the signature creations loved by thousands.
+        </p>
+      </header>
+
+      <div class="product-grid">
+        <!-- Product 1: Zabella Fiber Mascara -->
+        <article class="product-card reveal" style="--reveal-delay: 0.05s;" id="product-mascara">
+          <div class="product-card__media">
+            <img
+              src="zabella-mascara-hero-1280x720.jpg"
+              alt="Zabella Fiber Mascara matte-black and silver tube with two wands nestled in blush peony petals"
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__tag">BESTSELLER &middot; EYE BEAUTY</span>
+            <h3 class="product-card__title">Zabella Fiber Mascara</h3>
+            <p class="product-card__desc">
+              Weightless volume, dramatic curl, and all-day smudge-free elegance. Enriched with Vitamin E and Argan Oil to nourish every lash from root to tip.
+            </p>
+            <div class="product-card__footer">
+              <span class="product-card__price">RM 25</span>
+              <a
+                class="product-card__cta"
+                href="https://wa.me/60142752545?text=Hi%20Bella%2C%20I%27d%20like%20to%20order%20Zabella%20Fiber%20Mascara%20(RM%2025)!"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Order via WhatsApp</span>
+                <svg class="cta-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2: Zabella Soft-Focus Contact Lens -->
+        <article class="product-card reveal" style="--reveal-delay: 0.14s;" id="product-lens">
+          <div class="product-card__media">
+            <img
+              src="zabella-lens-hero-1280x720.jpg"
+              alt="Zabella Soft-Focus Contact Lens box, glass vials, and pastel lens case resting on dreamy blush clouds"
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__tag">BRIDGING EYES &amp; YOU</span>
+            <h3 class="product-card__title">Zabella Soft-Focus Contact Lens</h3>
+            <p class="product-card__desc">
+              Designed for effortless allure and breathable all-day comfort. Feather-light hydration with natural, luminous depth that enhances your gaze.
+            </p>
+            <div class="product-card__footer product-card__footer--single">
+              <a
+                class="product-card__cta product-card__cta--full"
+                href="https://wa.me/60142752545?text=Hi%20Bella%2C%20I%27d%20like%20to%20inquire%20about%20shades%20for%20Zabella%20Soft-Focus%20Contact%20Lens!"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Inquire Shades via WhatsApp</span>
+                <svg class="cta-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3: Sambal Kering Bilis Teratak Zabella -->
+        <article class="product-card reveal" style="--reveal-delay: 0.23s;" id="product-sambal">
+          <div class="product-card__media">
+            <img
+              src="sambal-kering-bilis-hero-1280x720.jpg"
+              alt="Open jar of Sambal Kering Bilis Teratak Zabella brimming with crispy anchovies and golden garlic beside its gold lid"
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__tag">ARTISAN CULINARY</span>
+            <h3 class="product-card__title">Sambal Kering Bilis Teratak Zabella</h3>
+            <p class="product-card__desc">
+              Slow-cooked to golden perfection with crispy premium anchovies, fragrant garlic, and fiery dried chilies. Irresistibly crunchy, bold, and unforgettable.
+            </p>
+            <div class="product-card__footer">
+              <span class="product-card__price">RM 20</span>
+              <a
+                class="product-card__cta"
+                href="https://wa.me/60142752545?text=Hi%20Bella%2C%20I%27d%20like%20to%20order%20a%20jar%20of%20Sambal%20Kering%20Bilis%20Teratak%20Zabella%20(RM%2020)!"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Order Jar via WhatsApp</span>
+                <svg class="cta-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 2: The Zabella Story & Brand Promise (#story)
+       ====================================================================== -->
+  <section class="section section--story" id="story" aria-labelledby="story-heading">
+    <div class="section__inner story-split">
+      <div class="story-lead reveal">
+        <div class="section-eyebrow">
+          <span class="section-eyebrow__text">THE ZABELLA PHILOSOPHY</span>
+          <span class="section-eyebrow__line" aria-hidden="true"></span>
+        </div>
+        <h2 class="section-title" id="story-heading">Where Everyday Rituals Become Luxury</h2>
+        <p class="story-lead__copy">
+          At Zabella, we believe luxury isn&rsquo;t reserved for special occasions&mdash;it belongs in your daily routine. Whether it is the confidence of effortlessly curled lashes, the allure of luminous eyes, or the authentic warmth of heritage recipes crafted with care, every Zabella creation is made to leave a lasting impression.
+        </p>
+      </div>
+
+      <ol class="pillars" aria-label="Zabella Brand Promise">
+        <li class="pillar reveal" style="--reveal-delay: 0.08s;">
+          <span class="pillar__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+              <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" />
+            </svg>
+          </span>
+          <div class="pillar__content">
+            <h3 class="pillar__title">
+              <span class="pillar__num">01</span>
+              <span class="pillar__dot" aria-hidden="true">&middot;</span>
+              <span>Thoughtfully Formulated</span>
+            </h3>
+            <p class="pillar__desc">
+              Premium ingredients selected for comfort, quality, and visible results.
+            </p>
+          </div>
+        </li>
+
+        <li class="pillar reveal" style="--reveal-delay: 0.16s;">
+          <span class="pillar__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3l7 3v5.5c0 4.6-3 8.5-7 9.8-4-1.3-7-5.2-7-9.8V6l7-3z" />
+              <path d="M9.2 12.2l1.9 1.9 3.8-4" />
+            </svg>
+          </span>
+          <div class="pillar__content">
+            <h3 class="pillar__title">
+              <span class="pillar__num">02</span>
+              <span class="pillar__dot" aria-hidden="true">&middot;</span>
+              <span>Authentic &amp; Trusted</span>
+            </h3>
+            <p class="pillar__desc">
+              Loved by loyal customers across Malaysia for consistent quality and care.
+            </p>
+          </div>
+        </li>
+
+        <li class="pillar reveal" style="--reveal-delay: 0.24s;">
+          <span class="pillar__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19.5l1.5-4.4A7.5 7.5 0 1 1 20 11.5z" />
+              <path d="M12 9.4c-.7-.8-2-.7-2.5.2-.5.8-.2 1.9.6 2.6L12 14l1.9-1.8c.8-.7 1.1-1.8.6-2.6-.5-.9-1.8-1-2.5-.2z" />
+            </svg>
+          </span>
+          <div class="pillar__content">
+            <h3 class="pillar__title">
+              <span class="pillar__num">03</span>
+              <span class="pillar__dot" aria-hidden="true">&middot;</span>
+              <span>Personal Concierge</span>
+            </h3>
+            <p class="pillar__desc">
+              Direct, friendly consultation and fast order fulfillment straight from Bella.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3: Personal Concierge & Contact Bella (#contact)
+       ====================================================================== -->
+  <section class="section section--concierge" id="contact" aria-labelledby="contact-heading">
+    <div class="section__inner">
+      <div class="concierge-card reveal">
+        <div class="section-eyebrow section-eyebrow--center">
+          <span class="section-eyebrow__line section-eyebrow__line--short" aria-hidden="true"></span>
+          <span class="section-eyebrow__text">PERSONAL CONCIERGE</span>
+          <span class="section-eyebrow__line section-eyebrow__line--short" aria-hidden="true"></span>
+        </div>
+
+        <h2 class="concierge-card__title" id="contact-heading">
+          Let&rsquo;s Connect &mdash; Speak Directly with Bella
+        </h2>
+
+        <p class="concierge-card__copy">
+          Have a question about choosing the right lens shade, styling your lashes, or placing a bundle order? Reach out personally to Bella for fast, friendly assistance, stock availability, and exclusive set offers.
+        </p>
+
+        <div class="concierge-identity">
+          <span class="concierge-identity__name">Bella &mdash; Founder &amp; Personal Concierge</span>
+          <a class="concierge-identity__phone" href="tel:+60142752545">+60 14-275 2545</a>
+        </div>
+
+        <div class="concierge-actions">
+          <a
+            class="btn-pill btn-pill--primary"
+            href="https://wa.me/60142752545?text=Hi%20Bella%2C%20I%27m%20interested%20in%20Zabella%20products!"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.8z" />
+              <path d="M9.5 9.2c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.5-.1.7l-.5.6c-.1.2-.1.4 0 .6.4.8 1.2 1.5 2 1.9.2.1.4.1.6 0l.6-.5c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.5.3-1.4.5-2.5.1-1.4-.5-3-1.6-4.1-3.1-1.1-1.4-1.6-2.7-1.5-3.6.1-.4.3-.7.6-.8z" />
+            </svg>
+            <span>WhatsApp Bella Now</span>
+          </a>
+
+          <a class="btn-pill btn-pill--outline" href="tel:+60142752545">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.6 4.2h2.7c.5 0 .9.3 1 .8l.8 3.2c.1.4 0 .9-.4 1.2l-1.5 1.2a12.5 12.5 0 0 0 4.2 4.2l1.2-1.5c.3-.4.8-.5 1.2-.4l3.2.8c.5.1.8.5.8 1v2.7c0 .6-.5 1.1-1.1 1.1C10.9 19.5 4.5 13.1 4.5 5.3c0-.6.5-1.1 1.1-1.1z" />
+            </svg>
+            <span>Call +60 14-275 2545</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       Minimalist Footer
+       ====================================================================== -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer__inner">
+      <a class="footer__logo" href="#hero" aria-label="Back to top">Zabella</a>
+      <nav class="footer__nav" aria-label="Footer Navigation">
+        <a class="footer__link" href="#collection">Collection</a>
+        <span class="footer__sep" aria-hidden="true">&middot;</span>
+        <a class="footer__link" href="#story">The Story</a>
+        <span class="footer__sep" aria-hidden="true">&middot;</span>
+        <a class="footer__link" href="#contact">Contact Bella</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 Zabella. Crafted with Elegance.</p>
+    </div>
+  </footer>
+</body>
+</html>
